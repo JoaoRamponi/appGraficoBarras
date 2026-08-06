@@ -7,7 +7,7 @@ export default function App() {
   const [loading, setLoading] = useState(true);
 
     useEffect(() => {
-    fetch("http://localhost/AulaPAMII/geragraficos.php") 
+    fetch("http://localhost/AulaPAMII/graficos/geragraficos.php") 
       .then((res) => res.json())
       .then((json) => {
         setDados(json);
@@ -77,9 +77,49 @@ const chartConfig = {
 
 const styles = StyleSheet.create({
   container: {
-    flex: 1,
-    backgroundColor: '#fff',
-    alignItems: 'center',
-    justifyContent: 'center',
+     flex: 1,
+     backgroundColor: "#fff" 
+    },
+  loader: { 
+    flex: 1, 
+    justifyContent: "center", 
+    alignItems: "center" 
   },
+  titulo: 
+  { fontSize: 22,
+    fontWeight: "bold", 
+    textAlign: "center",
+     marginVertical: 15 
+    },
+  subtitulo: 
+  { fontSize: 18, 
+    fontWeight: "600",
+     marginLeft: 15,
+     marginTop: 10
+   },
+  grafico: { 
+    marginVertical: 10,
+     borderRadius: 16, 
+     alignSelf: "center" 
+    },
+  legenda:
+   { marginTop: 10, 
+    paddingHorizontal: 20,
+     marginBottom: 20
+     },
+  legendaItem: 
+  { flexDirection: "row",
+     alignItems: "center",
+     marginBottom: 6 
+    },
+  caixaCor:  { 
+    width: 18, 
+    height: 18, 
+    marginRight: 8,
+     borderRadius: 4 
+    },
+  legendaTexto: {
+     fontSize: 14, 
+     color: "#333"
+     },
 });

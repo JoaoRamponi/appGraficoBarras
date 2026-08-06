@@ -1,0 +1,14 @@
+CREATE DATABASE graficosbd;
+USE graficosbd;
+
+CREATE TABLE produto(
+id INT AUTO_INCREMENT PRIMARY KEY,
+nome VARCHAR (50),
+quantidade INT 
+);
+
+
+SELECT * FROM produto;
+
+INSERT INTO produto(nome, quantidade) 
+VALUES('Cafe', 30),('Mandioca', 5),('Danone', 10),('Miojo', 2),('Pao', 8);
